@@ -3,9 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DnD Sound Effects</title>
+    <title>D&D Sound Board</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #1a1c1e;
+        }
+        .sound-card {
+            background-color: #26292e;
+            border: 1px solid #363a40;
+        }
+        .sound-btn {
+            background-color: #363a40;
+            transition: all 0.2s;
+        }
+        .sound-btn:hover {
+            background-color: #4a4f57;
+        }
+        .sound-btn:active {
+            transform: scale(0.98);
+        }
+    </style>
 </head>
-<body>
-    
+<body class="text-gray-200 min-h-screen p-8 flex flex-col">
+
+    <header class="mb-8">
+        <h1 class="text-4xl font-bold tracking-wider">D&D SOUND BOARD</h1>
+    </header>
+
+    <main class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 flex-grow">
+        <!-- BATTLE SECTION -->
+        <section>
+            <h2 class="text-xl font-bold mb-1">BATTLE</h2>
+            <p class="text-sm text-gray-400 mb-4">Text: Battle Sounds</p>
+            <div class="sound-card rounded-lg p-6 flex flex-col gap-3">
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>⚔️</span> Sword Clash
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🏹</span> Arrow Shot
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🔥</span> Fireball
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>👹</span> Orc Growl
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🪄</span> Healing Word
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🎲</span> Initiative Roll
+                </button>
+            </div>
+        </section>
+
+        <!-- AMBIENT SECTION -->
+        <section>
+            <h2 class="text-xl font-bold mb-1">AMBIENT</h2>
+            <p class="text-sm text-gray-400 mb-4">Text: Ambient Sounds</p>
+            <div class="sound-card rounded-lg p-6 flex flex-col gap-3">
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🏘️</span> Marketplace
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🍺</span> Tavern Brawl
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🌧️</span> Rain Storm
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🌲</span> Forest Sounds
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>💀</span> Creepy Cave
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>👻</span> Whispers
+                </button>
+            </div>
+        </section>
+
+        <!-- ENVIRONMENT SECTION -->
+        <section>
+            <h2 class="text-xl font-bold mb-1">ENVIRONMENT</h2>
+            <p class="text-sm text-gray-400 mb-4">Text: Environment Sounds</p>
+            <div class="sound-card rounded-lg p-6 flex flex-col gap-3">
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🚪</span> Dungeon Door
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>💥</span> Explosion
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🐉</span> Dragon Roar
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>🕸️</span> Traps Spring
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>⚡</span> Thunder Clap
+                </button>
+                <button class="sound-btn w-full py-3 px-4 rounded flex items-center justify-center gap-2">
+                    <span>💦</span> Water Splash
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER CONTROLS -->
+    <footer class="mt-auto pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-12">
+        <div class="flex flex-col gap-2 w-64">
+            <label for="volume" class="text-sm font-medium">Volume Control</label>
+            <input type="range" id="volume" name="volume" min="0" max="100" value="70" class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer accent-blue-500">
+            <div class="flex justify-between text-xs text-gray-500">
+                <span>0</span>
+                <span>100%</span>
+            </div>
+        </div>
+
+        <button class="bg-red-800 hover:bg-red-700 text-white px-8 py-3 rounded-md font-bold transition-colors shadow-lg active:scale-95">
+            Stop All Sounds
+        </button>
+    </footer>
+
 </body>
 </html>
